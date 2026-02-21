@@ -1,0 +1,1 @@
+this is some text to encode using Huffman tree and test my encoder
